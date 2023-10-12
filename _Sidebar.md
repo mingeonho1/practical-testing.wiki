@@ -1,7 +1,7 @@
 # 실용적인 테스트 가이드🛠️
 
 ### 🌟 주요 주제
-- [더 나은 테스트를 작성하기 위한 구체적 조언](#더 나은 테스트를 작성하기 위한 구체적 조언)
+- [더 나은 테스트를 작성하기 위한 구체적 조언](https://github.com/mingeonho1/practical-testing/wiki/더-나은-테스트를-작성하기-위한-구체적-조언)
   - 테스트에서만 필요한 메서드가 생겼는데 프로덕션 코드에서는 필요 없다면?
   - private 메서드의 테스트는 어떻게 하나요?
   - 테스트 수행도 비용이다. 환경 통합하기
@@ -10,7 +10,7 @@
   - Test Fixture 클렌징
   - 한 눈에 들어오는 Test Fixture 구성하기
   - given 절에서 deductQuantity(1)과 같은 API 사용은 지양하는 것이 좋다
-- [📌 Classicist VS. Mockist](#)
+- [📌 Classicist VS. Mockist](https://github.com/mingeonho1/practical-testing/wiki/📌 Classicist VS. Mockist)
 - [📌 BDDMockito](#)
 - [📌 @mock, @SPY, @Injectmocks](#)
 - [📌 Test Double](#)
